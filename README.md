@@ -5,7 +5,8 @@
 
 Independent developer building Progressive Web Apps (PWAs), Three.js / WebGL 3D interfaces, and Python automation workflows under **Mallik Group** and **Mallikgroup-for-Humanity** — crafting and shipping directly from mobile setups (Termux, Pydroid 3, Acode, `gh`, Vercel CLI).
 
-- 🌐 **Portfolio & 2026 Wrapped:** [mallik-portfolio-2026](https://github.com/nirajmallik143-hub/mallik-portfolio-2026)
+- 🌐 **Portfolio & 2026 Wrapped:** [Repo](https://github.com/nirajmallik143-hub/mallik-portfolio-2026) • [Live Site](https://nirajmallik143-hub.github.io/mallik-portfolio-2026/)
+- 🏛️ **Mallik Group for Humanity:** [mallik-group-humanity.vercel.app](https://mallik-group-humanity.vercel.app) • [GitHub Org](https://github.com/Mallikgroup-for-Humanity)
 
 ---
 
@@ -20,12 +21,12 @@ Independent developer building Progressive Web Apps (PWAs), Three.js / WebGL 3D 
 
 ## 🛠️ Active Projects (MIT License)
 
-| Project | Overview | Stack & Focus |
+| Project | Overview | Links & Stack |
 | :--- | :--- | :--- |
-| **Sikshya Global AI** (`Sikshya-global-Ai`) | Multilingual, multi-curriculum educational PWA and hybrid cloud/local-LLM tutoring platform | PWA, Cloud & Local LLMs, GitHub Pages / Netlify |
-| **Humanity Nepal AI** (`humanity-nepal-ai`) | Open-access intelligence with native-language grounding, autonomous Agent Mode, and an interactive Canvas workspace | Python orchestrator, MALLIK Group APIs, Vercel |
-| **EcoThread** (`Mallikgroup-for-Humanity/EcoThread`) | Carbon-aware Python code analyzer with a Three.js / WebGL AST visualizer and PWA support | Python, Three.js / WebGL, GitHub Pages |
-| **NepalCode Quantum Hub** (`Quantum Engine v7.6`) | Mobile-first quantum circuit simulator, OpenQASM/Qiskit exporter, and multimodal Screen AI studio | JavaScript / WebGL, Quantum simulation |
+| **Sikshya Global AI** | Multilingual, multi-curriculum educational PWA and hybrid cloud/local-LLM tutoring platform | [Live App](https://sikshya-ai-global.netlify.app) • PWA, Cloud & Local LLMs |
+| **Humanity Nepal AI** | Open-access intelligence with native-language grounding, autonomous Agent Mode, and Canvas workspace | [Live App](https://humanity-nepal-ai.vercel.app) • Python, MALLIK Group APIs, Vercel |
+| **EcoThread** | Carbon-aware Python code analyzer with a Three.js / WebGL AST visualizer and PWA support | [GitHub Repo](https://github.com/Mallikgroup-for-Humanity/EcoThread) • Python, Three.js / WebGL |
+| **NepalCode Quantum Hub** | Mobile-first quantum circuit simulator, OpenQASM/Qiskit exporter, and multimodal Screen AI studio | Quantum Engine v7.6 • JavaScript / WebGL |
 | **MARINESAT ORBIT** | Marine and fleet operations prototype evolved from satellite and berth telemetry dashboards | Telemetry UI, Maps & real-time data |
 | **AgriMind AI** | Autonomous agriculture intelligence PWA for crop diagnostics and market tracking | PWA, AI diagnostics |
 | **Everest Origin** (`everestorgin.ai`) | Glacial meltwater concept sourced from Solukhumbu and planned for bottling in Shivasatakshi, Jhapa for global export | Web hub, content & export planning |
